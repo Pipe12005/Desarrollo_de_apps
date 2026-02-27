@@ -1,0 +1,21 @@
+<h2>Mis tareas</h2>
+
+<div class="container">
+  <input 
+    type="text" 
+    id="tarea" 
+    placeholder="Escribe una tarea"
+    [(ngModel)]="tarea"
+    (keyup.enter)="agregarTarea()"
+  >
+  <button (click)="agregarTarea()">Agregar</button>
+</div>
+
+<ul id="lista">
+  <li *ngFor="let item of tareas; let i = index">
+    {{ item }}
+    <button class="btn-eliminar" (click)="eliminarTarea(i)">✕</button>
+  </li>
+</ul>
+
+<p *ngIf="tareas.length === 0" class="sin-tareas">No hay tareas aún</p>

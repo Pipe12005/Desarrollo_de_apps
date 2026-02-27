@@ -6,21 +6,21 @@ import { FormsModule } from '@angular/forms';
   selector: 'app-todo',
   standalone: true,
   imports: [CommonModule, FormsModule],
-  templateUrl: './todo.component.html',
-  styleUrls: ['./todo.component.css']
+  templateUrl: './todo.html',
+  styleUrls: ['./todo.css']
 })
 export class TodoComponent {
+  tarea: string = '';
   tareas: string[] = [];
-  nuevaTarea: string = '';
 
-  agregarTarea(): void {
-    if (this.nuevaTarea.trim() === '') return;
-    
-    this.tareas.push(this.nuevaTarea);
-    this.nuevaTarea = '';
+  agregarTarea() {
+    if (this.tarea.trim() === '') return;
+
+    this.tareas.push(this.tarea);
+    this.tarea = '';
   }
 
-  eliminarTarea(index: number): void {
+  eliminarTarea(index: number) {
     this.tareas.splice(index, 1);
   }
 }

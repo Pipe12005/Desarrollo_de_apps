@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'app-pagina1',
   imports: [],
   templateUrl: './pagina1.html',
-  styleUrl: './pagina1.css',
+  styleUrls: ['./pagina1.css'],
 })
 export class Pagina1 {
 
