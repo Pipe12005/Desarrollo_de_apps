@@ -1,0 +1,13 @@
+/* Basic styling for todo component */
+input {
+  margin-right: 8px;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+}
